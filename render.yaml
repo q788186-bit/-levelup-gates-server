@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: levelup-gates
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python server.py
+    healthCheckPath: /healthz
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: MIN_RAID_SECONDS
+        value: 300
