@@ -3067,6 +3067,44 @@ body.s3on #ui .holo.s3w::before,body.s3on #ui .holo.s3w::after{display:none}
 /* 21.10 (cls3): «Защита» of the Assassin (the shadow) and the Spellcaster (the barrier) is a press with a rest — the seconds on the button */
 .fp-btns #fpDef .dcd{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font:900 18px "Exo 2";color:#fff;text-shadow:0 0 6px #000,0 0 10px #000;pointer-events:none;z-index:3}
 .fp-btns #fpDef .dcd:empty{display:none}.fp-btns #fpDef.dcool .i-b{opacity:.3}.fp-btns #fpDef.dcool{border-color:rgba(160,170,200,.35)}
+.s3pass-top{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:8px;margin:2px 0 8px}
+.s3pass-top>div{border:1px solid rgba(95,208,255,.18);border-radius:10px;background:rgba(12,22,44,.55);padding:8px 10px}
+.s3pass-top small{display:block;font:700 8px/1.2 "Exo 2",sans-serif;letter-spacing:.12em;color:#7f9bc4;text-transform:uppercase}
+.s3pass-top b{display:block;margin-top:3px;font:900 15px/1.15 "Exo 2",sans-serif;color:#eaf4ff}
+.s3pass-bar{position:relative;height:18px;border:1px solid rgba(95,208,255,.25);border-radius:9px;background:rgba(4,10,24,.65);overflow:hidden;margin:0 0 10px}
+.s3pass-bar i{position:absolute;inset:0 auto 0 0;background:linear-gradient(90deg,#ffd166,#ff9f43);box-shadow:0 0 12px rgba(255,209,102,.55)}
+.s3pass-bar span{position:relative;z-index:1;display:block;text-align:center;font:800 10px/18px "Exo 2",sans-serif;color:#fff;text-shadow:0 1px 2px #000}
+.s3pass-elite{display:flex;align-items:center;justify-content:space-between;gap:10px;border:1px solid rgba(255,209,102,.35);border-radius:12px;background:linear-gradient(90deg,rgba(255,209,102,.12),rgba(255,106,60,.08));padding:9px 11px;margin:0 0 12px}
+.s3pass-elite b{display:block;font:900 11px/1.2 "Exo 2",sans-serif;letter-spacing:.08em;color:#ffd166}
+.s3pass-elite small{display:block;margin-top:2px;font:600 9px/1.35 "Exo 2",sans-serif;color:#a9c4dc}
+.s3pass-elite.on{border-color:rgba(109,255,176,.35);background:linear-gradient(90deg,rgba(109,255,176,.1),rgba(95,208,255,.06))}
+.s3pass-elite.on b{color:#6dffb0}
+.s3pass-elite .btn{flex:0 0 auto;font-size:10px;padding:7px 10px}
+.s3pass-tasks{display:grid;gap:7px;margin-bottom:14px}
+.s3pass-t{display:grid;grid-template-columns:1fr auto;gap:9px;align-items:center;border:1px solid rgba(95,208,255,.16);border-radius:10px;background:rgba(8,17,36,.55);padding:8px 10px}
+.s3pass-ti b{display:block;font:800 11px/1.2 "Exo 2",sans-serif;color:#eaf4ff}
+.s3pass-ti small{display:block;margin-top:2px;font:600 9px/1.2 "Exo 2",sans-serif;color:#8fa6cc}
+.s3pass-ti i{display:block;height:4px;border-radius:3px;background:rgba(255,255,255,.08);margin-top:5px;overflow:hidden}
+.s3pass-ti i u{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,#5fd0ff,#6dffb0)}
+.s3pass-b{min-width:78px;border:1px solid rgba(95,208,255,.35);border-radius:8px;background:rgba(95,208,255,.1);color:#bfe9ff;padding:6px 8px;font:800 9px/1.1 "Exo 2",sans-serif;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+.s3pass-b:hover:not(:disabled){background:rgba(95,208,255,.2)}
+.s3pass-b:disabled{cursor:default;opacity:.55}
+.s3pass-b.got{border-color:rgba(109,255,176,.35);background:rgba(109,255,176,.1);color:#6dffb0;opacity:.8}
+.s3pass-b.off{border-color:rgba(127,155,196,.2);background:rgba(127,155,196,.05);color:#7f9bc4}
+.s3pass-b.el{border-color:rgba(255,209,102,.4);background:rgba(255,209,102,.1);color:#ffd166}
+.s3pass-b.el.got{border-color:rgba(109,255,176,.35);background:rgba(109,255,176,.1);color:#6dffb0}
+.s3pass-list{display:grid;gap:6px}
+.s3pass-r{display:grid;grid-template-columns:34px minmax(0,1fr) auto minmax(0,1fr) auto;gap:7px;align-items:center;border:1px solid rgba(95,208,255,.12);border-radius:9px;background:rgba(8,17,36,.45);padding:6px 7px}
+.s3pass-r.on{border-color:rgba(95,208,255,.28);background:rgba(12,26,52,.6)}
+.s3pass-r.mil{border-color:rgba(255,209,102,.28)}
+.s3pass-lv{display:grid;place-items:center;width:30px;height:30px;border:1px solid rgba(95,208,255,.3);border-radius:8px;background:rgba(95,208,255,.08);font:900 12px/1 "Exo 2",sans-serif;color:#bfe9ff}
+.s3pass-rw small{display:block;font:700 7.5px/1.1 "Exo 2",sans-serif;letter-spacing:.1em;color:#7f9bc4}
+.s3pass-rw b{display:block;margin-top:2px;font:700 9px/1.25 "Exo 2",sans-serif;color:#d9e8ff}
+.s3pass-rw.el b{color:#ffd166}
+.s3pass-legend{display:flex;gap:14px;margin:-4px 0 8px;font:700 8px/1.2 "Exo 2",sans-serif;letter-spacing:.1em;color:#7f9bc4}
+.s3pass-legend i{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+.s3pass-legend i.fr{background:#5fd0ff}.s3pass-legend i.el{background:#ffd166}
+@media(max-width:620px){.s3pass-top{grid-template-columns:1fr 1fr}.s3pass-top>div:first-child{grid-column:1/-1}.s3pass-r{grid-template-columns:30px minmax(0,1fr) auto;grid-auto-flow:dense}.s3pass-r .s3pass-rw.el{grid-column:2}.s3pass-r .s3pass-b.el{grid-column:3}.s3pass-b{min-width:66px}.s3pass-elite{flex-wrap:wrap}}
 </style>
 </head>
 <body>
@@ -42755,7 +42793,7 @@ function rnMsg(m){
     case "room.host": if(RAIDN.room){ RAIDN.room.leader=m.leader; RAIDN.room.epoch=m.epoch; } rnEmit("host",{...m,me:m.leader===rnMeId()}); break;
     case "raid.start": RAIDN.start=m; RAIDN.end=null; break;
     case "raid.resume": RAIDN.start=RAIDN.start||{room:m.room,seed:m.seed,leader:m.leader}; break;
-    case "raid.end": RAIDN.end=m; { const mine=m.rewards&&m.rewards[rnMeId()]; if(mine) rnReward(m.raid,mine,m.rank); } break;
+    case "raid.end": RAIDN.end=m; { const mine=m.rewards&&m.rewards[rnMeId()]; if(mine) rnReward(m.raid,mine,m.rank); } if(m.result==="win"&&typeof passRaidWin==="function") passRaidWin(m.raid); break;
     case "raid.revive": if(m.by===rnMeId()&&m.cost&&typeof coinAdd==="function") coinAdd(-m.cost,"raid_revive"); break; /* the server recorded it; my coins pay */
     case "voice.peers": rnVoicePeers(m.peers); break;
     case "voice.signal": rnVoiceSignal(m); break;
@@ -44991,7 +45029,7 @@ function sy3Refresh(){ if(!SY3.built) return; const lv=P.level||1, xk=P.xpNext?M
   /* badges on the sections */
   const bn=(k,v)=>{ const b=SY3.el.querySelector("#s3Bn_"+k); if(b){ b.textContent=v||""; b.classList.toggle("on",!!v); } };
   const c=typeof clsActive==="function"?clsActive():null; bn("skills",c&&typeof treeFree==="function"&&treeFree(c)>0?"+"+treeFree(c):""); const L=P.day?P.day.gates:[]; bn("log",L.length?`${L.filter(g=>g.done).length}/${L.length}`:"");
-  bn("shop",""); bn("raid",typeof RAID!=="undefined"&&RAID.invite&&Date.now()-RAID.invite.at<3*3600e3?"!":typeof frBadgeN==="function"&&frBadgeN()?"+"+frBadgeN():typeof SQN!=="undefined"&&SQN.st&&SQN.st.code?"●":"");
+  bn("shop",""); bn("pass",typeof passClaimable==="function"&&passClaimable()?"!":""); bn("raid",typeof RAID!=="undefined"&&RAID.invite&&Date.now()-RAID.invite.at<3*3600e3?"!":typeof frBadgeN==="function"&&frBadgeN()?"+"+frBadgeN():typeof SQN!=="undefined"&&SQN.st&&SQN.st.code?"●":"");
   SY3.pNav.forEach(p=>p.el.classList.toggle("lock",!!SY3.sleep));
   sy3Quests(); }
 const sy3Flame=()=>`<svg class="s3i fl" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c-3.9 0-6.5-2.6-6.5-6.2 0-3.4 2.4-5.2 3.6-8.3.5 1.9 1.7 2.9 2.7 3.4.3-2.6 1.6-5 3.6-6.4-.3 2.8 3.1 5.6 3.1 10.4 0 4-2.6 7.1-6.5 7.1z"/></svg>`;
@@ -45123,14 +45161,126 @@ function sy3Deco(el){ if(!el||el.querySelector(".s3w-c")) return; el.insertAdjac
   const fr=el.querySelector(".holo-frame"); if(fr) fr.insertAdjacentHTML("beforeend",`<i class="s3w-el"></i><i class="s3w-el b"></i>`); sy3Snd("open"); }
 function sy3Skin(o){ try{ if(!SY3.on||!document.body.classList.contains("s3on")) return o; const c=o.cls||""; if(/\b(notif|s3w|toast|sysmsg|map)\b/.test(c)||/^s3w_/.test(o.id||"")) return o;
     return {...o, cls:(c+" s3w s3x").trim(), title:/s3w-k/.test(o.title||"")?o.title:`<span class="s3w-k">СИСТЕМА</span><span class="s3w-t">${o.title||""}</span>`, accent:o.accent||"#5fd0ff"}; }catch(e){ return o; } }
+const PASS_MAX=30, PASS_XP=100, PASS_ELITE_PRICE=250;
+const PASS_MONTHS=["ЯНВАРЬ","ФЕВРАЛЬ","МАРТ","АПРЕЛЬ","МАЙ","ИЮНЬ","ИЮЛЬ","АВГУСТ","СЕНТЯБРЬ","ОКТЯБРЬ","НОЯБРЬ","ДЕКАБРЬ"];
+const PASS_TASKS=[
+  {id:"d_deed",per:"day",group:"day",n:"Закрой 1 дело",need:1,xp:20},
+  {id:"d_min",per:"day",group:"day",n:"15 минут фокуса",need:15,xp:20},
+  {id:"d_gate",per:"day",group:"day",n:"Пройди 1 Врата",need:1,xp:20},
+  {id:"w_deed",per:"week",group:"week",n:"5 дел за неделю",need:5,xp:60},
+  {id:"w_min",per:"week",group:"week",n:"60 минут фокуса",need:60,xp:60},
+  {id:"w_raid",per:"week",group:"week",n:"Победи в 2 рейдах",need:2,xp:60},
+  {id:"s_xp",per:"season",group:"season",n:"Заработай 3 000 опыта",need:3000,xp:150},
+  {id:"s_raid",per:"season",group:"season",n:"Победи в 5 рейдах",need:5,xp:150},
+  {id:"s_deed",per:"season",group:"season",n:"Закрой 30 дел",need:30,xp:150},
+  {id:"s_min",per:"season",group:"season",n:"300 минут фокуса",need:300,xp:150}
+];
+function passKey(){ return todayKey().slice(0,7); }
+function passDateMs(k){ return new Date(k+"T00:00:00").getTime(); }
+function passWeekStartKey(){ const d=new Date(); const w=(d.getDay()+6)%7; d.setDate(d.getDate()-w); return todayKey(d); }
+function passSeasonStartKey(){ return passKey()+"-01"; }
+function passRangeKeys(from,to){ const out=[]; const d=new Date(from+"T12:00:00"), e=new Date(to+"T12:00:00"); let n=0; while(d<=e&&n++<400){ out.push(todayKey(d)); d.setDate(d.getDate()+1); } return out; }
+function passDayMin(k){ const E=(P.dj||[]).filter(e=>e&&e.d===k); if(E.length) return E.reduce((a,e)=>a+(+e.min||0),0); return +((P.lifeDay||{})[k]||0); }
+function passRangeDeeds(from,to){ return passRangeKeys(from,to).reduce((a,k)=>a+(+(P.history||{})[k]||0),0); }
+function passRangeMin(from,to){ return passRangeKeys(from,to).reduce((a,k)=>a+passDayMin(k),0); }
+function passRangeGates(from,to){ return Object.keys(P.cleared||{}).filter(k=>k>=from&&k<=to).reduce((a,k)=>a+((P.cleared[k]||[]).length),0); }
+function passRaidWins(S,from){ const t=passDateMs(from); return (S.raids||[]).filter(r=>r&&r.ts>=t).length; }
+function passState(){
+  const key=passKey();
+  let S=P.sysPass;
+  if(!S||typeof S!=="object") S=P.sysPass={};
+  if(S.key!==key){
+    const eliteUntil=Math.max(0,+S.eliteUntil||0);
+    S=P.sysPass={key,xp:0,claimed:{free:[],elite:[]},tclaimed:{},raids:[],xp0:xpAll(),eliteUntil:eliteUntil>Date.now()?eliteUntil:0};
+  }
+  S.xp=Math.max(0,Math.floor(+S.xp||0));
+  S.claimed=S.claimed&&typeof S.claimed==="object"?S.claimed:{};
+  ["free","elite"].forEach(b=>{ const a=Array.isArray(S.claimed[b])?S.claimed[b]:[]; S.claimed[b]=a.map(n=>+n).filter(n=>n>=1&&n<=PASS_MAX); });
+  S.tclaimed=S.tclaimed&&typeof S.tclaimed==="object"?S.tclaimed:{};
+  S.raids=Array.isArray(S.raids)?S.raids.map(r=>typeof r==="number"?{id:"legacy"+r,ts:r}:r).filter(r=>r&&typeof r.ts==="number"):[];
+  const cut=Date.now()-100*864e5; S.raids=S.raids.filter(r=>r.ts>=cut).slice(-200);
+  const ks=Object.keys(S.tclaimed); if(ks.length>240){ ks.sort().slice(0,ks.length-240).forEach(k=>delete S.tclaimed[k]); }
+  if(!(S.xp0>=0)) S.xp0=xpAll();
+  S.level=Math.min(PASS_MAX,1+Math.floor(S.xp/PASS_XP));
+  S.eliteUntil=Math.max(0,+S.eliteUntil||0);
+  return S;
+}
+function passElite(){ const S=passState(); return S.eliteUntil>Date.now()||!!(P.pass&&P.pass.until>Date.now()); }
+function passEliteText(){ const S=passState(); if(S.eliteUntil>Date.now()) return `Элита открыта до ${fmtDate(S.eliteUntil)}`; if(P.pass&&P.pass.until>Date.now()) return `Элита по Пропуску Игрока до ${fmtDate(P.pass.until)}`; return `Элитная ветка закрыта · ✦ ${PASS_ELITE_PRICE}`; }
+function passRaidWin(id){ try{ const S=passState(); if(!id||S.raids.some(r=>r.id===String(id))) return false; S.raids.push({id:String(id),ts:Date.now()}); const cut=Date.now()-100*864e5; S.raids=S.raids.filter(r=>r.ts>=cut).slice(-200); saveP(); if(typeof sy3Refresh==="function") sy3Refresh(); return true; }catch(e){ return false; } }
+function passTaskKey(t){ if(t.per==="day") return "d:"+todayKey(); if(t.per==="week") return "w:"+passWeekStartKey(); return "s:"+passState().key; }
+function passTaskProgress(t,S){
+  if(t.id==="d_deed") return +((P.history||{})[todayKey()]||0);
+  if(t.id==="d_min") return passDayMin(todayKey());
+  if(t.id==="d_gate") return ((P.cleared||{})[todayKey()]||[]).length;
+  if(t.id==="w_deed") return passRangeDeeds(passWeekStartKey(),todayKey());
+  if(t.id==="w_min") return passRangeMin(passWeekStartKey(),todayKey());
+  if(t.id==="w_raid") return passRaidWins(S,passWeekStartKey());
+  if(t.id==="s_xp") return Math.max(0,xpAll()-(S.xp0||0));
+  if(t.id==="s_raid") return passRaidWins(S,passSeasonStartKey());
+  if(t.id==="s_deed") return passRangeDeeds(passSeasonStartKey(),todayKey());
+  if(t.id==="s_min") return passRangeMin(passSeasonStartKey(),todayKey());
+  return 0;
+}
+function passTaskClaimed(t,S){ return !!S.tclaimed[passTaskKey(t)+":"+t.id]; }
+function passClaimable(){ const S=passState(); for(const t of PASS_TASKS){ if(!passTaskClaimed(t,S)&&passTaskProgress(t,S)>=t.need) return true; } for(let l=1;l<=S.level;l++){ if(!S.claimed.free.includes(l)) return true; if(passElite()&&!S.claimed.elite.includes(l)) return true; } return false; }
+function passReward(lvl,elite){
+  const L=Math.max(1,Math.min(PASS_MAX,+lvl||1));
+  if(!elite){ const R={coins:60+L*12}; if(L%5===0) R.sh=2+Math.floor(L/10); if(L===5||L===15||L===25) R.shield=1; if(L===10||L===20) R.item=2; if(L===20) R.skin="neon"; if(L===30){ R.item=3; R.title="Печать Сезона"; } return R; }
+  const R={coins:120+L*20,sh:1+Math.floor(L/6)}; if(L%10===0) R.item=L>=20?3:2; if(L===5||L===15||L===25) R.flask=1; if(L===15) R.skin="flame"; if(L===30) R.title="Элита Врат"; return R;
+}
+function passRewardText(R){ const out=[]; if(R.sh) out.push(`✦ ${R.sh}`); if(R.coins) out.push(`◉ ${coinFmt(R.coins)}`); if(R.shield) out.push("щит серии"); if(R.flask) out.push("+1 эликсир"); if(R.skin){ const s=SKINS.find(x=>x.id===R.skin); out.push(`облик «${s?s.n:R.skin}»`); } if(R.title) out.push(`титул «${R.title}»`); if(R.item!=null) out.push(R.item>=3?"вещь +ранг":"вещь"); return out.join(" · ")||"—"; }
+function passTaskClaim(id){
+  const S=passState(), t=PASS_TASKS.find(x=>x.id===id); if(!t) return;
+  const key=passTaskKey(t)+":"+id; if(S.tclaimed[key]) return;
+  if(passTaskProgress(t,S)<t.need){ toast("Задание ещё не выполнено","#ff8aa0"); return; }
+  S.tclaimed[key]=1; S.xp+=t.xp; saveP(); sy3Snd("buy"); toast(`Задание выполнено · +${t.xp} опыта пропуска`,"#ffd166"); sy3PassRefresh(); sy3Refresh();
+}
+function passClaim(lvl,branch){
+  const S=passState(); lvl=+lvl; const elite=branch==="elite";
+  if(!(lvl>=1&&lvl<=PASS_MAX)) return; if(S.level<lvl){ toast("Уровень пропуска ещё не достигнут","#ff8aa0"); return; } if(elite&&!passElite()){ toast("Элитная ветка закрыта","#ff8aa0"); return; }
+  const arr=S.claimed[elite?"elite":"free"]; if(arr.includes(lvl)) return;
+  try{ const got=progGive(passReward(lvl,elite),"Пропуск"); arr.push(lvl); saveP(); sy3Snd("chest"); toast(`Уровень ${lvl} · ${got.join(" · ")||"награда получена"}`,"#ffd166"); sy3PassRefresh(); sy3Refresh(); }catch(e){ console.warn("pass claim",e); toast("Не удалось выдать награду","#ff8aa0"); }
+}
+function passEliteBuy(){
+  const S=passState(); if(passElite()){ toast("Элитная ветка уже открыта","#ffd166"); return; }
+  if((P.shards||0)<PASS_ELITE_PRICE){ toast(`Нужно ✦ ${PASS_ELITE_PRICE} · у тебя ✦ ${P.shards||0}`,"#ff8aa0"); return; }
+  P.shards=(P.shards||0)-PASS_ELITE_PRICE; S.eliteUntil=Math.max(Date.now(),S.eliteUntil||0)+30*864e5; saveP(); hud(); sy3Snd("chest"); toast(`Элитная ветка открыта до ${fmtDate(S.eliteUntil)}`,"#ffd166"); sy3PassRefresh(); sy3Refresh();
+}
+function passTaskRow(t,S){ const p=Math.min(t.need,Math.max(0,passTaskProgress(t,S))), done=p>=t.need, got=passTaskClaimed(t,S); const cls="s3pass-b"+(got?" got":done?"":" off"); return `<div class="s3pass-t"><div class="s3pass-ti"><b>${t.n}</b><small>${p} / ${t.need} · +${t.xp} XP</small><i><u style="width:${Math.min(100,Math.round(p/t.need*100))}%"></u></i></div><button class="${cls}" data-pass-task="${t.id}" ${done&&!got?"":"disabled"}>${got?"ПОЛУЧЕНО":done?"ЗАБРАТЬ":"В ПРОЦЕССЕ"}</button></div>`; }
+function passRewardRow(lvl,S,elite){
+  const f=passReward(lvl,false), e=passReward(lvl,true), fc=S.claimed.free.includes(lvl), ec=S.claimed.elite.includes(lvl), fReady=S.level>=lvl&&!fc, eReady=elite&&S.level>=lvl&&!ec;
+  const fCls="s3pass-b"+(fc?" got":fReady?"":" off"), eCls="s3pass-b el"+(ec?" got":eReady?"":" off");
+  return `<div class="s3pass-r${S.level>=lvl?" on":""}${lvl%5===0?" mil":""}"><i class="s3pass-lv">${lvl}</i><div class="s3pass-rw"><small>БЕСПЛАТНО</small><b>${passRewardText(f)}</b></div><button class="${fCls}" data-pass-free="${lvl}" ${fReady?"":"disabled"}>${fc?"ПОЛУЧЕНО":S.level<lvl?"—":"ЗАБРАТЬ"}</button><div class="s3pass-rw el"><small>ЭЛИТА</small><b>${passRewardText(e)}</b></div><button class="${eCls}" data-pass-elite="${lvl}" ${eReady?"":"disabled"}>${ec?"ПОЛУЧЕНО":!elite?"ЗАКРЫТО":S.level<lvl?"—":"ЗАБРАТЬ"}</button></div>`;
+}
+function sy3PassInner(){
+  const S=passState(), elite=passElite(), maxed=S.level>=PASS_MAX, xpIn=maxed?PASS_XP:S.xp%PASS_XP, pct=maxed?100:Math.min(100,Math.round(xpIn/PASS_XP*100));
+  const mon=PASS_MONTHS[new Date().getMonth()]||"СЕЗОН";
+  const groups=[["day","ЕЖЕДНЕВНЫЕ"],["week","НЕДЕЛЬНЫЕ"],["season","СЕЗОННЫЕ"]];
+  const tasks=groups.map(([g,title])=>`<h4 class="s3-h">${title}</h4><div class="s3pass-tasks">${PASS_TASKS.filter(t=>t.group===g).map(t=>passTaskRow(t,S)).join("")}</div>`).join("");
+  return `<div class="s3pass-top"><div><small>СЕЗОН</small><b>${mon} · ПЕЧАТЬ ВРАТ</b></div><div><small>УРОВЕНЬ</small><b>${S.level} / ${PASS_MAX}</b></div><div><small>ОПЫТ</small><b>${S.xp} XP</b></div></div>
+    <div class="s3pass-bar"><i style="width:${pct}%"></i><span>${maxed?"МАКСИМУМ":`${xpIn} / ${PASS_XP} XP`}</span></div>
+    <div class="s3pass-elite${elite?" on":""}"><div><b>${elite?"ЭЛИТНАЯ ВЕТКА ОТКРЫТА":"ЭЛИТНАЯ ВЕТКА"}</b><small>${passEliteText()} · награды элиты выдаются отдельно от бесплатных</small></div>${elite?"":`<button class="btn" id="s3PassElite">Открыть · ✦ ${PASS_ELITE_PRICE}</button>`}</div>
+    <p class="s3-note">Опыт пропуска дают только задания сезона. Уровни пропуска не влияют на силу — награды забираются вручную.</p>
+    ${tasks}
+    <h4 class="s3-h">НАГРАДЫ СЕЗОНА</h4><div class="s3pass-legend"><span><i class="fr"></i>бесплатно</span><span><i class="el"></i>элита</span></div>
+    <div class="s3pass-list">${Array.from({length:PASS_MAX},(_,i)=>passRewardRow(i+1,S,elite)).join("")}</div>`;
+}
+function sy3PassRefresh(){ const m=open.get("s3w_pass"); if(!m) return; const root=m.el.querySelector("#s3PassBody"); if(!root) return; root.innerHTML=sy3PassInner(); sy3PassWire(root); }
+function sy3PassWire(el){
+  el.querySelectorAll("[data-pass-free]").forEach(b=>b.onclick=()=>passClaim(+b.dataset.passFree,"free"));
+  el.querySelectorAll("[data-pass-elite]").forEach(b=>b.onclick=()=>passClaim(+b.dataset.passElite,"elite"));
+  el.querySelectorAll("[data-pass-task]").forEach(b=>b.onclick=()=>passTaskClaim(b.dataset.passTask));
+  const buy=el.querySelector("#s3PassElite"); if(buy) buy.onclick=passEliteBuy;
+}
+function sy3PassWin(){ sy3Snd("select"); return sy3Win("pass","ПРОПУСК СИСТЕМЫ",`<div id="s3PassBody">${sy3PassInner()}</div>`,{accent:"#ffd166",wide:true,onMount:sy3PassWire}); }
 function sy3Open(k){ if(!SY3.built) sy3Build(); if(SY3.sleep){ sy3Snd("deny"); return; } sy3Snd("select"); const p=SY3.pNav.find(q=>q.el.dataset.s===k); if(p){ p.el.classList.remove("pulse"); void p.el.offsetWidth; p.el.classList.add("pulse"); }
   if(typeof syTourHit==="function") syTourHit(k);
   const real=(tab,title,col,top,id)=>sy3Win(id||k,title,`${top||""}<div id="rlPanel" class="s3-real"></div>`,{accent:col,wide:true,onMount:()=>{ REAL.tab=tab; REAL.sph=null; REAL.sel=null; realPanel(); }});
   if(k==="skills"){ const c=clsActive(); return real("skills","НАВЫКИ","#9d7cff",`<button class="s3-path" id="s3Path"><i>${sy3I("star")}</i><span><b>${c?"ПУТЬ КЛАССА · "+KLS[c].n.toUpperCase():"ПУТЬ КЛАССА"}</b><small>${c?(typeof treeFree==="function"&&treeFree(c)>0?`свободных очков: ${treeFree(c)} — вложи их`:"ветки умений твоего класса"):"класс выбирается в обучении боя"}</small></span><em>›</em></button>`); }
   if(k==="daily") return real("deeds","ЕЖЕДНЕВНЫЙ КВЕСТ","#43e08a",`<p class="s3-note top">Закрой все дела дня — Система добавит <b>✦ ${SY3_DAYB} фокуса</b>. ${syLocked()?"":"Каждое дело открывает Врата в мире."}</p>`);
   if(k==="shop") return sy3Win(k,"МАГАЗИН",sy3ShopHTML(),{accent:"#ffb347",wide:true,onMount:sy3ShopWire});
-  /* 05.11 (Anton): «Пропуск системы» — будущий платный пропуск; пока окно «в разработке» */
-  if(k==="pass") return sy3Win("pass","ПРОПУСК СИСТЕМЫ",`<div class="s3-help"><p><b>В разработке.</b></p><p>Пропуск системы откроет особые награды, облики и задания сезона. Система готовит его — следи за обновлениями.</p></div>`,{accent:"#ffd166"});
+  if(k==="pass") return sy3PassWin();
   if(k==="log") return sy3DiaryWin();
   /* 20.10 (11:30): «Рейд» is one window with the tabs Рейд · Отряд · Рейтинг; the profile (the bar) has the tab «Коллекция теней» (sys3w.js) */
   if(k==="raid"||k==="squad"||k==="rate") return sy3Tab("raid",k==="raid"?(SY3.tabLast&&SY3.tabLast.raid)||"raid":k);
@@ -45483,8 +45633,8 @@ function migApplyNow(me,pass){ const O=me.old, G=me.gift, to=O.to||null; if(P.ol
   if(typeof sy3Refresh==="function") sy3Refresh(); return true; }
 if(typeof COIN_WHY!=="undefined") COIN_WHY.oldgold="осколки из старой Системы";
 /* the Profile: «Пропуск Игрока до …» */
-function passLine(){ const p=P.pass; if(!p||!p.until) return ""; const on=p.until>Date.now();
-  return `<div class="s3-kv pass"><span>Пропуск Игрока</span><b>${on?`до ${fmtDate(p.until)}`:`закончился ${fmtDate(p.until)}`}</b></div>`; }
+function passLine(){ let out=""; const p=P.pass; if(p&&p.until){ const on=p.until>Date.now(); out+=`<div class="s3-kv pass"><span>Пропуск Игрока</span><b>${on?`до ${fmtDate(p.until)}`:`закончился ${fmtDate(p.until)}`}</b></div>`; }
+  try{ const S=passState(); out+=`<div class="s3-kv pass"><span>Пропуск системы</span><b>${S.level}/${PASS_MAX} · ${S.xp} XP${passElite()?" · элита":""}</b></div>`; }catch(e){} return out; }
 
 /* ===== sysstart.js ===== */
 /* ================= THE NEW START (19.10): «сначала Система, потом мир» =================
